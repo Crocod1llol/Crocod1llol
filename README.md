@@ -1,3 +1,10 @@
+## NOTICE
+
+I have migrated to codeberg. This account will no longer be in use.
+
+If you want to go to my profile, heres the link: https://codeberg.org/Crocod1l
+
+
 ## Hey
 
 Its me, Crocod1l (also known as Cro or Crocod1l*lol*)
